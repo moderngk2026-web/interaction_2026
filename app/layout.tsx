@@ -15,8 +15,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Interaction - Admin Dashboard",
-  description: "Event management system dashboard",
+  title: "Interaction 2027 | Modern College, Ganeshkhind, Pune",
+  description: "Interaction 2027 brings technology, creativity, and collaboration together at Modern College, Ganeshkhind, Pune. Event and registration details are coming soon.",
 };
 
 export default function RootLayout({
