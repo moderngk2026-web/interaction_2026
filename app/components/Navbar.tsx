@@ -25,14 +25,14 @@ export default function Navbar() {
         <nav className="site-nav" aria-label="Main navigation">
           {links.map((link) => <Link key={link.href} href={link.href} className={pathname === link.href ? "active" : ""}>{link.label}</Link>)}
         </nav>
-        <Link href="/register" className="header-cta">Registration updates <ArrowUpRight size={16} /></Link>
+        <Link href="/register" className="header-cta">Registration form <ArrowUpRight size={16} /></Link>
         <button className="menu-toggle" type="button" aria-expanded={open} aria-controls="mobile-navigation" aria-label={open ? "Close menu" : "Open menu"} onClick={() => setOpen(!open)}>
           {open ? <X size={24} /> : <Menu size={24} />}
         </button>
       </div>
       {open && <nav id="mobile-navigation" className="mobile-nav" aria-label="Mobile navigation">
         {links.map((link) => <Link key={link.href} href={link.href} onClick={() => setOpen(false)}>{link.label}<ArrowUpRight size={18} /></Link>)}
-        <Link href="/register" onClick={() => setOpen(false)}>Registration updates<ArrowUpRight size={18} /></Link>
+        <Link href="/register" onClick={() => setOpen(false)}>Registration form<ArrowUpRight size={18} /></Link>
       </nav>}
     </header>
   );
